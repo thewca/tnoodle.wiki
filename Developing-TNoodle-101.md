@@ -108,3 +108,5 @@ Total 4 (delta 3), reused 0 (delta 0)
 To git@github.com:jfly/tnoodle.git
    ac3396e..6e947b7  master -> master
 ```
+
+The observant reader will have noticed that all of tnoodle's submodules point to repositories in cubing/. Unfortunately, forking a project does not create forks of that project's subprojects. This means that if you want to make changes to a submodule, you must commit to cubing/, if you don't have permission to do this, ask someone for admin privileges on cubing/tnooddce
