@@ -14,6 +14,10 @@ Some useful `tmt` commands:
 * `./tmt make dist -p timer` - This produces a jar file in timer/dist. Sometimes running the jar file behaves differently than doing a `make run`.
 * `./tmt make release -p timer` - This is how jar files make their way to https://github.com/cubing/tnoodle/downloads. Don't run this command unless you mean it!
 
+## Eclipse
+
+I prefer to do Java development in Eclipse, so I made sure that each tnoodle project is a full fledged Eclipse project (they each have a .classpath and .project file). Furthermore, the whole tnoodle directory can be opened as an Eclipse workspace. Simply go to File > Import > Existing Projects into Workspace, and enter your tnoodle directory under "Select root directory". Eclipse should automagically detect all the tnoodle projects.
+
 ## Pulling in changes from upstream (cubing/tnoodle)
 
 * `git pull git@github.com:cubing/tnoodle.git`
