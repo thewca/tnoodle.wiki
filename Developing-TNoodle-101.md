@@ -25,4 +25,4 @@ I prefer to do Java development in Eclipse, so I made sure that each tnoodle pro
 
 ## Pushing changes upstream
 
-The recommended way of doing this is `git push` followed by issuing a pull request from your fork to cubing/tnoodle.
+After you've pushed your commits to your fork of tnoodle (`git push`), run `./tmt pull-request`. `pull-request` will run `./tmt make check`, and if successful, will create a pull request on `cubing/tnoodle` for you.
