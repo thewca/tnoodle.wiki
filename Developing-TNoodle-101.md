@@ -20,7 +20,7 @@ I prefer to do Java development in Eclipse, so I made sure that each tnoodle pro
 
 ## Pulling in changes from upstream (cubing/tnoodle)
 
-* `git pull git@github.com:cubing/tnoodle.git`
+* `git pull git@github.com:cubing/tnoodle.git [master]`
 * `git push` updates your fork of cubing/tnoodle
 
 ## Pushing changes upstream
