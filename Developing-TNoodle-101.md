@@ -12,7 +12,7 @@ Some useful `tmt` commands:
 * `./tmt graph --descriptions` - A good way to get an overview of what comprises TNoodle, and the dependencies between those things.
 * `./tmt make run -p wca` - Compile and run wca target. `make run` is very useful for developing.
 * `./tmt make dist -p wca` - This produces a jar file in timer/dist. Sometimes running the jar file behaves differently than doing a `make run`.
-* `./tmt release -p wca` - This is how jar files make their way to https://github.com/cubing/tnoodle/releases. Don't run this command unless you mean it!
+* `./tmt release` - This is how files make their way to https://github.com/cubing/tnoodle/releases. Don't run this command unless you mean it!
 
 ## Eclipse
 
