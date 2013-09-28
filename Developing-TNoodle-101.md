@@ -1,4 +1,4 @@
-Nobody commits directly to cubing/tnoodle. Instead, people fork cubing/tnoodle, commit there, and issue a pull request. The rest of this guide assumes you have done that and have opened a bash prompt in your local tnoodle directory.
+Nobody commits directly to cubing/tnoodle. Instead, people fork cubing/tnoodle, commit there, and issue a pull request. The rest of this guide assumes you have cloned your own fork of cubing/tnoodle and have opened a bash prompt in that directory.
 
 ## Compiling
 
