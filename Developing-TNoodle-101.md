@@ -6,6 +6,7 @@ Back when TNoodle was just my personal project, I decided it would be a good ide
 
 * Python 3+. tmt only runs on Python3 (I've only tested against Python 3.3).
 * JDK 6+. Both java and javac must be in your PATH. `java -version` and `javac -version` should output the same thing.
+* Node + NPM. This is needed to install jshint, which is needed for linting javascript files. We have a git pre-commit hook that runs jshint on any modified javascript files.
 
 Some useful `tmt` commands:
 
