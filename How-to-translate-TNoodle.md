@@ -7,3 +7,5 @@ TODO - instructions for setting up internationalize, with screenshots
 - https://github.com/thewca/worldcubeassociation.org/wiki/Translating-the-website
 
 TODO - add instructions for downloading and emailing the translation to the WST
+
+TNoodle translations must be approved by a WCA Delegate before merging them up.
