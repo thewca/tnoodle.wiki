@@ -29,7 +29,3 @@ I prefer to do Java development in Eclipse, so I made sure that each tnoodle pro
 
 * `git pull git@github.com:cubing/tnoodle.git [master]`
 * `git push` updates your fork of cubing/tnoodle
-
-## Pushing changes upstream
-
-After you've pushed your commits to your fork of tnoodle (`git push`), run `./tmt pull-request`. `pull-request` will run `./tmt make check`, and if successful, will create a pull request on cubing/tnoodle for you.
