@@ -13,7 +13,7 @@ Some useful `tmt` commands:
 * `./tmt graph --descriptions` - A good way to get an overview of what comprises TNoodle, and the dependencies between those things.
 * `./tmt make run -p wca` - Compile and run wca target. `make run` is very useful for developing.
 * `./tmt make dist -p wca` - This produces a jar file in timer/dist. Sometimes running the jar file behaves differently than doing a `make run`.
-* `TNOODLE_GH_AUTH_TOKEN=... ./tmt release` - This is how files make their way to https://github.com/cubing/tnoodle/releases. Don't run this command unless you mean it! If you don't have a personal access token set up yet, you can create one [here](https://github.com/settings/tokens/new).
+* `TNOODLE_GH_ACCESS_TOKEN=... ./tmt release` - This is how files make their way to https://github.com/cubing/tnoodle/releases. Don't run this command unless you mean it! If you don't have a personal access token set up yet, you can create one [here](https://github.com/settings/tokens/new).
 
 ## Releasing
 
