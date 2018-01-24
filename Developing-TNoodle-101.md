@@ -19,7 +19,7 @@ Some useful `tmt` commands:
 
 **IMPORTANT: Make sure every translation is up to date before releasing!!**
 
-Edit version attribute in bower.json, and commit the change. Then run `./tmt release`. After that, send in two PRs to the WCA website, [one to update the `regulations-data` branch](https://github.com/thewca/worldcubeassociation.org/pull/1038) and [one to update the `master` branch](https://github.com/thewca/worldcubeassociation.org/pull/1039).
+Edit version attribute in bower.json, and commit the change. Then run `./tmt release`. After that, send in two PRs to the WCA website, [one to update the `regulations-data` branch](https://github.com/thewca/worldcubeassociation.org/pull/2477) and [one to update the `master` branch](https://github.com/thewca/worldcubeassociation.org/pull/2476).
 
 ## Eclipse
 
