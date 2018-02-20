@@ -4,7 +4,7 @@ Nobody commits directly to cubing/tnoodle. Instead, people fork cubing/tnoodle, 
 
 Back when TNoodle was just my personal project, I decided it would be a good idea to write my own build system from scratch. This was not a good idea. To run TNoodleMakeTools (tmt) you need:
 
-* Python 3+. tmt only runs on Python3 (I've only tested against Python 3.3).
+* Python 3+. tmt only runs on Python3.
 * JDK 6+. Both java and javac must be in your PATH. `java -version` and `javac -version` should output the same thing.
 * Node (and NPM). This is needed to install jshint, which is needed for linting javascript files. We have a git pre-commit hook that runs jshint on any modified javascript files.
 
