@@ -17,7 +17,7 @@ Some useful `tmt` commands:
 
 ## Releasing
 
-**IMPORTANT: Make sure every translation is up to date before releasing!!**
+**IMPORTANT: Make sure every translation is up to date before releasing!!** You can check the status of the translations via `./tmt i18n check`.
 
 **IMPORTANT: Be sure to follow the instructions for [Release Testing](https://github.com/thewca/tnoodle/wiki/Release-Testing).**
 
