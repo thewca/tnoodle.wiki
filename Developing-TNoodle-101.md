@@ -22,7 +22,7 @@ Some useful `tmt` commands:
 **IMPORTANT: Be sure to follow the instructions for [Release Testing](https://github.com/thewca/tnoodle/wiki/Release-Testing).**
 
 Edit version attribute in bower.json, and commit the change. Then run `./tmt release`.
-It will create a commit with the new compiled `tnoodle.js`, a new version tag, as well as a draft for the release. After that, send in two PRs to the WCA website, [one to update the `regulations-data` branch](https://github.com/thewca/worldcubeassociation.org/pull/2477) and [one to update the `master` branch](https://github.com/thewca/worldcubeassociation.org/pull/2476).
+It will create a commit with the new compiled `tnoodle.js`, a new version tag, as well as a draft for the release. After that, send in two PRs to the WCA website, [one to update the `regulations-data` branch](https://github.com/thewca/worldcubeassociation.org/pull/3457) and [one to update the `master` branch](https://github.com/thewca/worldcubeassociation.org/pull/3456).
 
 ## Eclipse
 
