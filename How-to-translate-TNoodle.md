@@ -6,4 +6,4 @@ When you're done translating, email the WST (software@worldcubeassociation.org) 
 
 TNoodle translations must be approved by a WCA Delegate before merging them up.
 
-The WST maintains a list of all TNoodle translators in [this Google Sheet](https://docs.google.com/spreadsheets/d/1gHfwPdLv_ODWtXWbklNEM2dVziMdc27sq_x0eBXd55w/).
+The WST maintains a list of all TNoodle translators in [this Google Sheet](https://docs.google.com/spreadsheets/d/1in-dSOu02uu995UVCobtygNZtroK1g_g60n4zggsA4g/edit#gid=0).
