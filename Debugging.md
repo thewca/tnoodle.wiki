@@ -10,20 +10,21 @@ There will be a message like `Listening for transport dt_socket at address: 5005
 * Go to **Debug/Add Configuration...** and select Kotlin.
 * Replace (or adapt) the content of `launch.json` with
 
-```{
+```
+{
     "version": "0.2.0",
     "configurations": [
         {
-            "type": "kotlin",
+            "type": "java",
+            "name": "Debug (Launch) - Current File",
             "request": "attach",
-            "name": "Kotlin Launch",
-            "projectRoot": "${workspaceFolder}",
             "hostName": "localhost",
-            "timeout": 30000,
             "port": 5005
         }
     ]
-}```
+}
+```
+
 
 
 Replace the "port" property if necessary.
